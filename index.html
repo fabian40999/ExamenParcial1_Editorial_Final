@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Control de Accesos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Control de Accesos</h1>
+  </header>
+
+  <main>
+
+    <section id="crear-cuenta">
+      <h2>Crear Cuenta de Usuario</h2>
+      <form action="crear_usuario.php" method="POST">
+        <label for="nuevo_usuario">Usuario:</label>
+        <input type="text" id="nuevo_usuario" name="nuevo_usuario" required>
+
+        <label for="nueva_password">Contraseña:</label>
+        <input type="password" id="nueva_password" name="nueva_password" required>
+
+        <button type="submit">Crear Cuenta</button>
+      </form>
+    </section>
+   
+    <section id="login">
+      <h2>Iniciar Sesión</h2>
+      <form action="login.php" method="POST">
+      <label for="usuario">Usuario:</label>
+      <input type="text" id="usuario" name="usuario" required>
+
+      <label for="password">Contraseña:</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Iniciar sesión</button>
+      </form>
+
+    </section>
+
+ 
+    <section id="kiosco">
+      <h2>Kiosco de Acceso</h2>
+      <form action="registrar_acceso.php" method="POST">
+        <label for="identificador">Número de identificación:</label>
+        <input type="text" id="identificador" name="identificador" required>
+
+        <label for="tipo">Tipo de persona:</label>
+        <select id="tipo" name="tipo" required>
+          <option value="empleado">Empleado</option>
+          <option value="visita">Visita</option>
+         
+        </select>
+
+        <label for="accion">Acción:</label>
+        <select id="accion" name="accion" required>
+          <option value="entrada">Entrada</option>
+          <option value="salida">Salida</option>
+        </select>
+
+        <button type="submit">Registrar Acceso</button>
+      </form>
+    </section>
+
+
+    <section id="visitas">
+      <h2>Registro de Visitas</h2>
+      <form action="registrar_visita.php" method="POST">
+        <label for="nombreVisita">Nombre:</label>
+        <input type="text" id="nombreVisita" name="nombreVisita" required>
+
+        <label for="motivo">Motivo:</label>
+        <input type="text" id="motivo" name="motivo" required>
+
+        <label for="area">Área a visitar:</label>
+        <input type="text" id="area" name="area" required>
+
+        <button type="submit">Registrar Visita</button>
+      </form>
+    </section>
+
+
+    <section id="eventos">
+      <h2>Registro de Eventos</h2>
+      <form action="registrar_evento.php" method="POST">
+        <label for="nombre_evento">Nombre del evento:</label>
+        <input type="text" id="nombre_evento" name="nombre_evento" required>
+
+        <label for="invitado">Nombre del invitado:</label>
+        <input type="text" id="invitado" name="invitado" required>
+
+        <button type="submit">Registrar Invitado</button>
+      </form>
+    </section>
+
+   
+    <section id="reportes">
+      <h2>Reportes</h2>
+      <form action="reporte_accesos.php" method="GET">
+        <button type="submit">Generar Reporte de Accesos</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Editorial &copy; 2025 - Sistema de Control de Accesos</p>
+  </footer>
+</body>
+</html>
